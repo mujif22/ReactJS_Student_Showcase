@@ -1,0 +1,5 @@
+import React from 'react'
+export function Card({ children, className='' }){ return <div className={['card', className].join(' ')}>{children}</div> }
+export function CardHeader({ children, className='' }){ return <div className={['card-header', className].join(' ')}>{children}</div> }
+export function CardTitle({ children, className='' }){ return <div className={className} style={{fontWeight:600}}>{children}</div> }
+export function CardContent({ children, className='' }){ return <div className={['card-content', className].join(' ')}>{children}</div> }
